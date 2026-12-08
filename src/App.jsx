@@ -104,6 +104,7 @@ return (
                 id="amount"
                 type="number"
                 placeholder="Enter loan amount"
+                onWheel={(e) => e.currentTarget.blur()}
                 value={amount}
                 onChange={(e) => setAmount(e.target.value)}
                 className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-teal-500"
@@ -119,6 +120,7 @@ return (
                 id="interest"
                 type="number"
                 placeholder="Enter interest rate"
+                onWheel={(e) => e.currentTarget.blur()}
                 value={interest}
                 onChange={(e) => setInterest(e.target.value)}
                 className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-teal-500"
@@ -134,6 +136,7 @@ return (
                 id="tenure"
                 type="number"
                 placeholder="Enter loan tenure"
+                onWheel={(e) => e.currentTarget.blur()}
                 value={tenure}
                 onChange={(e) => setTenure(e.target.value)}
                 className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-teal-500"
